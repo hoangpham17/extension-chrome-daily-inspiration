@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Inspiration</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="background-animation"></div>
+  
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <i class="fas fa-quote-left"></i>
+        <h1>Daily Inspiration</h1>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="quote-card">
+        <button id="refresh" class="btn-refresh">
+          <i class="fas fa-sync-alt"></i>
+        </button>
+        <div class="quote-icon">
+          <i class="fas fa-quote-left"></i>
+        </div>
+        <blockquote id="quote" class="quote">Loading...</blockquote>
+        <cite id="author" class="author">Author</cite>
+      </div>
+
+      <div class="search-section">
+        <div class="search-container">
+          <div class="search-input-wrapper">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="Search Google" />
+          </div>
+          <button id="search-btn" class="btn btn-secondary">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Start your day with inspiration</p>
+    </footer>
+  </div>
+  
+  <script src="quotes.js"></script>
+  <script src="newtab.js"></script>
+</body>
+</html>
